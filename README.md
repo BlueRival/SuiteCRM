@@ -1,3 +1,7 @@
+> **No longer maintained.** BlueRival no longer works on this project. It stays here for reference: it gets no fixes, no security updates and no new releases. BlueRival's maintained open-source projects are at https://bluerival.com/oss.
+>
+> This repository is BlueRival's fork of [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM). Look there for the project itself.
+
 ##SuiteCRM 7.7.8
 
 [![Build Status](https://travis-ci.org/salesagility/SuiteCRM.svg?branch=master)](https://travis-ci.org/salesagility/SuiteCRM)
@@ -49,4 +53,3 @@ The following links offer various ways to view, contribute and collaborate to th
 SuiteCRM is an open source project. As such please do not contact us directly via email or phone for SuiteCRM support. Instead please use our support forum. By using the forum the knowledge is shared with everyone in the community. Our developers answer questions on the forum daily but it also gives the other members of the community the opportunity to contribute. If you would like customisations to specifically fit your SuiteCRM  needs then please use our contact form.
 
 SuiteCRM is published under the AGPLv3 license.
-
